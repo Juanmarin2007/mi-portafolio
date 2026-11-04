@@ -35,7 +35,8 @@ a { color: var(--acento); }
 .footer { text-align: center; padding: 2rem; color: var(--suave); font-size: .9rem; }
 
 /* Botón para volver arriba */
-.volver-arriba { position: fixed; bottom: 20px; right: 20px; background: var(--acento); color: white; padding: 12px; border-radius: 50%; text-decoration: none; z-index: 1000; }
+.volver-arriba { position: fixed; bottom: 20px; right: 20px; background: var(--acento); color: white; padding: 12px; border-radius: 50%; text-decoration: none; z-index: 1000; opacity: 0; visibility: hidden; transition: opacity 0.3s ease; }
+.volver-arriba.visible { opacity: 1; visibility: visible; }
 
 /* Adaptación para celulares */
 @media (max-width: 600px) {
