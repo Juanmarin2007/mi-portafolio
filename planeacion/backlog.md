@@ -25,7 +25,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la parte de arriba, cuando hago clic en "Proyectos", entonces la página baja hasta la sección de proyectos.
 - [ ] Dado que hice scroll hasta el final, cuando miro la parte superior de la pantalla, entonces el menú sigue visible.
 
-**Issue:** #
+**Issue:** #1 
 
 ---
 
@@ -41,7 +41,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la sección "Habilidades", cuando la leo, entonces las habilidades están agrupadas en "Frontend" y "Herramientas".
 - [ ] Dado que estoy en el menú, cuando hago clic en "Habilidades", entonces la página baja hasta esa sección.
 
-**Issue:** #
+**Issue:** #2
 
 ---
 
@@ -57,7 +57,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que veo el pie de página, cuando reviso su contenido, entonces encuentro el símbolo ©, el año 2026 y el nombre del aprendiz.
 - [ ] Dado que estoy en el pie de página, cuando hago clic en un enlace de una red social, entonces se abre el destino en una pestaña nueva.
 
-**Issue:** #
+**Issue:** #3
 
 ---
 
@@ -73,7 +73,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que veo el enlace de un proyecto, cuando leo su texto, entonces dice "Ver código".
 - [ ] Dado que hago clic en "Ver código", cuando se abre el repositorio de GitHub, entonces se muestra en una pestaña nueva.
 
-**Issue:** #
+**Issue:** #4
 
 ---
 
@@ -89,7 +89,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que navego desde un celular, cuando reviso el contenido, entonces los textos y elementos se ajustan al ancho de la pantalla.
 - [ ] Dado que uso el portafolio desde un celular, cuando navego por la página, entonces no necesito hacer scroll horizontal para ver el contenido.
 
-**Issue:** #
+**Issue:** #5
 
 ---
 
@@ -105,4 +105,4 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que hago clic en el botón "Volver arriba", cuando se ejecuta la acción, entonces la página regresa a la parte superior.
 - [ ] Dado que estoy en la parte superior de la página, cuando reviso el botón, entonces no interfiere con el menú de navegación.
 
-**Issue:** #
+**Issue:** #6

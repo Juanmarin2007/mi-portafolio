@@ -6,95 +6,95 @@
   <title>Mi Portafolio | Aprendiz ADSO</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body id="inicio">
 
   <header class="hero">
     <nav class="nav">
       <span class="logo">&lt;MiPortafolio /&gt;</span>
       <ul>
         <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
+
     <div class="hero-texto">
       <p class="saludo">Hola, soy</p>
-      <h1>juan esteban marin arias</h1>
+      <h1>Juan Esteban Marín Arias</h1>
       <p class="rol">Aprendiz de Análisis y Desarrollo de Software · SENA CDITI</p>
     </div>
   </header>
 
   <main>
 
-    <!-- =========================================================
-         PARTE B (guiada) — Paso 1
-         TODO: Reemplaza el párrafo de ejemplo con 3 o 4 líneas
-         sobre ti: quién eres, qué te gusta de programar y qué
-         quieres aprender. Cambia también "Tu Nombre Aquí" arriba.
-         ========================================================= -->
     <section id="sobre-mi" class="seccion">
       <h2>Sobre mí</h2>
-      <p> Soy aprendiz de Análisis y Desarrollo de Software en el SENA.
-          Me interesa la programación y el desarrollo de software.
-          En mi tiempo libre disfruto jugar videojuegos y dormir.
-          Quiero seguir aprendiendo y mejorando mis habilidades en programación..</p>
+      <p>
+        Soy aprendiz de Análisis y Desarrollo de Software en el SENA.
+        Me interesa la programación y el desarrollo de software.
+        En mi tiempo libre disfruto jugar videojuegos y dormir.
+        Quiero seguir aprendiendo y mejorando mis habilidades en programación.
+      </p>
     </section>
 
-    <!-- =========================================================
-         RETO (calificable)
-         TODO: Agrega 3 tarjetas <article class="tarjeta"> con
-         proyectos o ejercicios que hayas hecho en el programa.
-         Cada tarjeta debe tener: <h3> con el nombre, un <p> con
-         la descripción y una lista <ul class="etiquetas"> con las
-         tecnologías usadas. Abajo tienes una tarjeta de ejemplo:
-         reemplázala por las tuyas.
-         ========================================================= -->
-    <section id="proyectos" class="seccion">
-  <h2>Proyectos</h2>
-  <div class="grid">
-
-    <article class="tarjeta">
-      <h3>Sistema de asistencias del SENA</h3>
-      <p>Sistema diseñado para automatizar el registro y control de asistencias de los aprendices del SENA.</p>
+    <section id="habilidades" class="seccion">
+      <h2>Habilidades</h2>
       <ul class="etiquetas">
         <li>HTML</li>
         <li>CSS</li>
         <li>JavaScript</li>
-      </ul>
-    </article>
-
-    <article class="tarjeta">
-      <h3>Calculadora en Python</h3>
-      <p>Programa desarrollado para realizar operaciones matemáticas básicas mediante una interfaz sencilla.</p>
-      <ul class="etiquetas">
         <li>Python</li>
-        <li>Programación</li>
-      </ul>
-    </article>
-
-    <article class="tarjeta">
-      <h3>Portafolio personal</h3>
-      <p>Página web personal creada para presentar mi información, proyectos y habilidades como aprendiz de ADSO.</p>
-      <ul class="etiquetas">
-        <li>HTML</li>
-        <li>CSS</li>
         <li>Git</li>
         <li>GitHub</li>
       </ul>
-    </article>
+    </section>
 
-  </div>
-</section>
-    <!-- =========================================================
-         PARTE B (guiada) — Paso 2
-         TODO: Agrega tu correo y el enlace a tu perfil de GitHub
-         en la lista de contacto.
-         ========================================================= -->
+    <section id="proyectos" class="seccion">
+      <h2>Proyectos</h2>
+      <div class="grid">
+
+        <article class="tarjeta">
+          <h3>Sistema de asistencias del SENA</h3>
+          <p>Sistema diseñado para automatizar el registro y control de asistencias de los aprendices del SENA.</p>
+          <ul class="etiquetas">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <p><a href="https://github.com/Juanmarin2007" target="_blank" rel="noopener">Ver en GitHub</a></p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Calculadora en Python</h3>
+          <p>Programa desarrollado para realizar operaciones matemáticas básicas mediante una interfaz sencilla.</p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>Programación</li>
+          </ul>
+          <p><a href="https://github.com/Juanmarin2007" target="_blank" rel="noopener">Ver en GitHub</a></p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Portafolio personal</h3>
+          <p>Página web personal creada para presentar mi información, proyectos y habilidades como aprendiz de ADSO.</p>
+          <ul class="etiquetas">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Git</li>
+            <li>GitHub</li>
+          </ul>
+          <p><a href="https://github.com/Juanmarin2007/mi-portafolio" target="_blank" rel="noopener">Ver repositorio</a></p>
+        </article>
+
+      </div>
+    </section>
+
     <section id="contacto" class="seccion">
       <h2>Contacto</h2>
       <ul class="contacto">
-        <li>juanes7pro@gmail.com </li>
-        <li>https://github.com/Juanmarin2007/mi-portafolio.git</li>
+        <li><a href="mailto:juanes7pro@gmail.com">juanes7pro@gmail.com</a></li>
+        <li><a href="https://github.com/Juanmarin2007" target="_blank" rel="noopener">Mi perfil de GitHub</a></li>
       </ul>
     </section>
 
@@ -102,7 +102,13 @@
 
   <footer class="footer">
     <p>Hecho con HTML, CSS y Git · <span id="anio"></span></p>
+    <p>
+      <a href="https://github.com/Juanmarin2007" target="_blank" rel="noopener">GitHub</a> |
+      <a href="mailto:juanes7pro@gmail.com">Correo</a>
+    </p>
   </footer>
+
+  <a href="#inicio" class="volver-arriba" aria-label="Volver arriba">↑</a>
 
   <script src="js/main.js"></script>
 </body>
