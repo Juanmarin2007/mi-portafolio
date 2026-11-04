@@ -1,10 +1,7 @@
 # Entrega · Git y GitHub II (Planear en GitHub)
 
-Completa los datos y haz commit de este archivo.
-
-- **Nombre completo:** TODO
-- **Usuario de GitHub:** TODO
-- **Repositorio:** https://github.com/TODO/mi-portafolio
-- **Tablero (GitHub Projects):** TODO
-  <!-- Pega la URL del tablero. Se ve así: https://github.com/users/tu-usuario/projects/1 -->
-- **Issue del bug (reto):** #
+- **Nombre completo:** Juan Marin
+- **Usuario de GitHub:** Juanmarin2007
+- **Repositorio:** https://github.com/Juanmarin2007/mi-portafolio
+- **Tablero (GitHub Projects):** https://github.com/users/Juanmarin2007/projects/3/views/1
+- **Issue del bug (reto):** #7
